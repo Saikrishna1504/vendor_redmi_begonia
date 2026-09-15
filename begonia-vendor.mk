@@ -7,7 +7,8 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/redmi/begonia/proprietary/system/etc/device_features/begonia.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/device_features/begonia.xml \
-    vendor/redmi/begonia/proprietary/system/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/init.vtservice.rc \
+    vendor/redmi/begonia/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
+    vendor/redmi/begonia/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
     vendor/redmi/begonia/proprietary/vendor/etc/.tp/.ht120.mtc:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/.ht120.mtc \
     vendor/redmi/begonia/proprietary/vendor/etc/.tp/.thermal_policy_08:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/.thermal_policy_08 \
     vendor/redmi/begonia/proprietary/vendor/etc/.tp/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.conf \
@@ -348,24 +349,9 @@ PRODUCT_PACKAGES += \
     libcamera_chroma_nr.xiaomi \
     libcamera_imagecodec_jni.xiaomi \
     libcamera_mianode_jni.xiaomi \
-    libcomutils \
-    libimsma \
-    libimsma_adapt \
-    libimsma_rtp \
-    libimsma_socketwrapper \
-    libmtk_vt_service \
-    libmtk_vt_wrapper \
-    libsignal \
-    libsink-mtk \
-    libsource \
-    libvcodec_cap \
-    libvcodec_capenc \
-    libvt_avsync \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.mms@1.0 \
     vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.videotelephony-V1-ndk \
-    vendor.mediatek.hardware.videotelephony@1.0 \
     AVCSecureVdecCA \
     VP9SecureVdecCA \
     arm.graphics-V1-ndk_platform \
@@ -1021,26 +1007,36 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.power@2.0 \
     vendor.microtrust.hardware.soter@1.0 \
     wechat.beanpod \
+    libmtk_vt_wrapper \
+    libvcodec_cap \
+    libvcodec_capenc \
+    vendor.mediatek.hardware.videotelephony-V1-ndk \
+    vendor.mediatek.hardware.videotelephony@1.0 \
+    libcomutils \
+    libimsma \
+    libimsma_adapt \
+    libimsma_rtp \
+    libimsma_socketwrapper \
+    libmtk_vt_service \
+    libsignal \
+    libsink-mtk \
+    libsource \
+    libvt_avsync \
     EngineerMode \
-    ImsService \
     MiuiCamera \
     SoterService \
+    ImsService \
+    MtkGbaService \
+    MtkTelephonyAssist \
     cloud-common \
-    mediatek-common \
-    mediatek-framework \
     mediatek-ims-base \
-    mediatek-ims-common \
-    mediatek-ims-extension-plugin \
-    mediatek-ims-legacy \
-    mediatek-telecom-common \
     mediatek-telephony-base \
-    mediatek-telephony-common \
+    mediatek-ims-extension-plugin \
     android.hardware.gpu@1.0-service.xml \
     android.hardware.neuralnetworks@1.3-service-mtk-dsp-gpu.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     manifest_media_c2_V1_2_default.xml \
     manifest_vendor.dolby.hardware.dms.xml \
-    vtservice \
     batteryd \
     bp_kmsetkey_ca \
     ccci_fsd \
@@ -1108,9 +1104,14 @@ PRODUCT_PACKAGES += \
     wfca \
     wmt_launcher \
     wmt_loader \
-    xcap
+    xcap \
+    vtservice
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_media_c2@1_2-mediatek \
     vendor_lib_hw_vulkan_mt6785_so \
     vendor_lib64_hw_vulkan_mt6785_so
+
+PRODUCT_BOOT_JARS += \
+    mediatek-ims-base \
+    mediatek-telephony-base
