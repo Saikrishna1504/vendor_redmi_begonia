@@ -531,7 +531,6 @@ PRODUCT_PACKAGES += \
     libwvhidl \
     libwvdrmengine \
     vendor.mediatek.hardware.audio@6.1 \
-    vendor.mediatek.hardware.bluetooth.audio@2.1 \
     APUWareUtilsServer \
     APUWareXrpServer \
     gc2375af_mipi_raw_IdxMgr \
