@@ -511,7 +511,7 @@ PRODUCT_PACKAGES += \
     libh264dec_sd.ca7 \
     libh264dec_se.ca7 \
     libh264enc_sa.ca7 \
-    libmnl \
+    libmnl_mtk \
     libmp4enc_sa.ca7 \
     libmp4enc_xa.ca7 \
     libmsbc_mtk \
