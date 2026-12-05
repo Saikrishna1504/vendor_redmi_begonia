@@ -21225,6 +21225,7 @@ cc_prebuilt_library_shared {
                 "libnativehelper",
                 "libui",
                 "libgui",
+                "libgui_shim",
                 "libmedia",
                 "libbase",
                 "libfmq",
