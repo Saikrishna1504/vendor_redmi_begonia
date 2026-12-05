@@ -69,6 +69,7 @@ cc_prebuilt_library_shared {
                 "libcamera_client",
                 "libcamera_metadata",
                 "libgui",
+                "libgui_shim",
                 "libbinder",
                 "libutils",
                 "libcutils",
