@@ -962,7 +962,6 @@ PRODUCT_PACKAGES += \
     libvcodecdrv_header_stub \
     libvia-ril \
     libvidhance \
-    libwifi-hal-mtk \
     ov02a10af_mipi_raw_IdxMgr \
     ov02a10af_mipi_raw_tuning \
     ov02a10alpha_mipi_raw_IdxMgr \
