@@ -22758,35 +22758,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "rttv",
-    owner: "redmi",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/rttv",
-            ],
-            shared_libs: [
-                "libaedv",
-                "libcutils",
-                "liblog",
-                "libz",
-                "libc",
-                "libdl",
-                "libm",
-                "libc++",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    check_elf_files: false,
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "starter",
     owner: "redmi",
     target: {

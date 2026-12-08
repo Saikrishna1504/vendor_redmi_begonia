@@ -1084,7 +1084,6 @@ PRODUCT_PACKAGES += \
     muxreport \
     netdagent \
     nvram_daemon \
-    rttv \
     starter \
     stroke \
     teei_daemon \
